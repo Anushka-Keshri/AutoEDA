@@ -1,0 +1,39 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local datasets and generated reports
+data/
+uploads/
+*.csv
+!tests/sample_messy.csv
+*.xlsx
+*.xls
+*.parquet
+autoeda_cleaned.csv
+autoeda_report.html
+*_cleaned.csv
+*_report.html
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

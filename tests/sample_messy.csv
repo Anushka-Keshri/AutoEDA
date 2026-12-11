@@ -1,0 +1,6 @@
+Customer  ID,Full Name,Age,Status,Mixed Value,Notes
+001, Alice Smith ,42,Active,10,ok
+002, Bob Jones ,NA,?,hundred, 
+001, Alice Smith ,42,Active,10,ok
+004, Carol Lee ,-,-,20,- 
+005,  Eve Clark  ,38,Inactive,NA, 
